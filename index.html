@@ -310,16 +310,21 @@ h1 {
 }
 
 .avatar {
-  width: 44px;
-  height: 44px;
+  width: 56px;
+  height: 56px;
   border-radius: var(--r-inner);
   background: var(--surface-raised);
   border: 1px solid var(--border-strong);
-  display: grid;
-  place-items: center;
-  color: var(--text-primary);
-  font: 500 15px var(--font-display);
+  overflow: hidden;
   flex-shrink: 0;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
 }
 
 .profile-name {
@@ -803,7 +808,7 @@ footer {
     <aside class="profile-card" aria-label="Profile summary">
       <div class="status"><span class="dot" aria-hidden="true"></span>Open to analytics roles</div>
       <div class="profile-top">
-        <div class="avatar" aria-hidden="true">SU</div>
+        <div class="avatar"><img src="saurav.jpg" alt="Saurav Upadhyay"></div>
         <div>
           <div class="profile-name">Saurav Upadhyay</div>
           <div class="profile-role">Analytics Engineer · Kathmandu, Nepal</div>
